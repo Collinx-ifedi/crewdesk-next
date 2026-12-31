@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://crewdeskltd.com/sitemap.xml
+Sitemap: https://www.crewdeskltd.com/sitemap.xml
